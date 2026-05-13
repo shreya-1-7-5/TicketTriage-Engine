@@ -1,0 +1,1 @@
+Tests remain active unless start and end times are set. Without these, tests do not expire automatically.
